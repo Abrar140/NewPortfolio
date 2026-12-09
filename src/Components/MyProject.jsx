@@ -1,6 +1,7 @@
 import React from "react";
 import { Box, Typography, Grid } from "@mui/material";
 import Project from "./Project";
+import { colors } from "../theme";
 
 const MyProjects = () => {
   const projects = [
@@ -88,14 +89,14 @@ const MyProjects = () => {
   return (
     <Box
       sx={{
-        backgroundColor: "#121212",
-        color: "#ffffff",
+        backgroundColor: colors.background,
+        color: colors.white,
         minHeight: "100vh",
         padding: "2rem",
         textAlign: "center",
       }}
     >
-      <Typography variant="h6" sx={{ color: "#f39c12", mb: 1 }}>
+      <Typography variant="h6" sx={{ color: colors.accent, mb: 1 }}>
         MY PROJECTS
       </Typography>
       <Typography variant="h4" sx={{ fontWeight: "bold", mb: 2 }}>

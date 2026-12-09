@@ -13,6 +13,7 @@ import {
 } from "@mui/material";
 import MenuIcon from "@mui/icons-material/Menu";
 import { Link } from "react-router-dom";
+import { colors } from "../theme";
 
 const NavBar = () => {
   const [anchorEl, setAnchorEl] = useState(null);
@@ -30,7 +31,10 @@ const NavBar = () => {
   return (
     <AppBar
       position="static"
-      sx={{ backgroundColor: "#f39c12", borderBottom: "2px solid #f39c12" }}
+      sx={{
+        backgroundColor: colors.accent,
+        borderBottom: `2px solid ${colors.accent}`,
+      }}
     >
       <Toolbar
         sx={{

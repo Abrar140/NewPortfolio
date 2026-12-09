@@ -10,6 +10,7 @@ import {
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import { SiLeetcode } from "react-icons/si";
+import { colors, shadows } from "../theme";
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -42,34 +43,34 @@ const Contact = () => {
   return (
     <Box
       sx={{
-        backgroundColor: "#1e1e1e",
+        backgroundColor: colors.surface,
         padding: "2rem",
         textAlign: "center",
-        boxShadow: "0px 4px 20px rgba(255, 255, 255, 0.1)",
+        boxShadow: shadows.light,
         "&:hover": {
-          boxShadow: "0px 4px 20px rgba(255, 255, 255, 0.2)",
+          boxShadow: shadows.strong,
         },
       }}
     >
       <ToastContainer />
       <Typography
         variant="h4"
-        sx={{ marginBottom: 2, color: "#f39c12", fontWeight: "bold" }}
+        sx={{ marginBottom: 2, color: colors.accent, fontWeight: "bold" }}
       >
         Get in Touch
       </Typography>
-      <Typography variant="body1" sx={{ marginBottom: 4, color: "#fff" }}>
+      <Typography variant="body1" sx={{ marginBottom: 4, color: colors.white }}>
         Have a project in mind or just want to connect? Let's chat!
       </Typography>
 
       <Grid container spacing={4} justifyContent="center">
         <Grid item xs={12} md={6}>
-          <Box sx={{ textAlign: "left", color: "#fff" }}>
+          <Box sx={{ textAlign: "left", color: colors.white }}>
             {[
               {
                 icon: (
                   <LocationOn
-                    sx={{ color: "#f39c12", fontSize: 30, marginRight: 2 }}
+                    sx={{ color: colors.accent, fontSize: 30, marginRight: 2 }}
                   />
                 ),
                 title: "Location",
@@ -78,7 +79,7 @@ const Contact = () => {
               {
                 icon: (
                   <Phone
-                    sx={{ color: "#f39c12", fontSize: 30, marginRight: 2 }}
+                    sx={{ color: colors.accent, fontSize: 30, marginRight: 2 }}
                   />
                 ),
                 title: "Phone",
@@ -87,7 +88,7 @@ const Contact = () => {
               {
                 icon: (
                   <Email
-                    sx={{ color: "#f39c12", fontSize: 30, marginRight: 2 }}
+                    sx={{ color: colors.accent, fontSize: 30, marginRight: 2 }}
                   />
                 ),
                 title: "Email",
@@ -96,7 +97,7 @@ const Contact = () => {
               {
                 icon: (
                   <LinkedIn
-                    sx={{ color: "#f39c12", fontSize: 30, marginRight: 2 }}
+                    sx={{ color: colors.accent, fontSize: 30, marginRight: 2 }}
                   />
                 ),
                 title: "LinkedIn",
@@ -105,7 +106,7 @@ const Contact = () => {
       href="https://www.linkedin.com/in/muhammad-abrar-07315a290/"
       target="_blank"
       rel="noopener noreferrer"
-      style={{ color: "#fff", textDecoration: "none" }}
+      style={{ color: colors.white, textDecoration: "none" }}
     >
       muhammad-abrar-07315a290
     </a>
@@ -118,7 +119,7 @@ const Contact = () => {
               {
                 icon: (
                   <GitHub
-                    sx={{ color: "#f39c12", fontSize: 30, marginRight: 2 }}
+                    sx={{ color: colors.accent, fontSize: 30, marginRight: 2 }}
                   />
                 ),
                 title: "GitHub",
@@ -127,7 +128,7 @@ value: (
       href="https://github.com/Abrar140"
       target="_blank"
       rel="noopener noreferrer"
-      style={{ color: "#fff", textDecoration: "none" }}
+      style={{ color: colors.white, textDecoration: "none" }}
     >
       Abrar140
     </a>
@@ -136,7 +137,7 @@ value: (
                {
                 icon: (
                <SiLeetcode
-                   style={{ color: "#f39c12", fontSize: 30, marginRight: 2 }}
+                   style={{ color: colors.accent, fontSize: 30, marginRight: 2 }}
                />
                 ),
                 title: "Leetcode",
@@ -145,7 +146,7 @@ value: (
       href="https://leetcode.com/u/abrar140/"
       target="_blank"
       rel="noopener noreferrer"
-      style={{ color: "#fff", textDecoration: "none" }}
+      style={{ color: colors.white, textDecoration: "none" }}
     >
       abrar140
     </a>
@@ -170,7 +171,7 @@ value: (
         <Grid item xs={12} md={6}>
           <Box
             sx={{
-              backgroundColor: "#232020",
+              backgroundColor: colors.surfaceElevated,
               padding: "30px",
               borderRadius: "10px",
             }}
@@ -184,16 +185,16 @@ value: (
                 onChange={handleChange}
                 sx={{
                   marginBottom: 2,
-                  backgroundColor: "#1e1e1e",
+                  backgroundColor: colors.surface,
                   borderRadius: "5px",
                   "& .MuiOutlinedInput-root": {
-                    "& fieldset": { borderColor: "#f39c12" }, // Default border color
-                    "&:hover fieldset": { borderColor: "#d68709" }, // On hover
-                    "&.Mui-focused fieldset": { borderColor: "#f39c12" }, // On focus
+                    "& fieldset": { borderColor: colors.accent },
+                    "&:hover fieldset": { borderColor: colors.accentHover },
+                    "&.Mui-focused fieldset": { borderColor: colors.accent },
                   },
-                  input: { color: "#fff" }, // Text color
+                  input: { color: colors.white },
                 }}
-                InputLabelProps={{ style: { color: "#f39c12" } }} // Label color
+                InputLabelProps={{ style: { color: colors.accent } }}
                 required
               />
               <TextField
@@ -205,16 +206,16 @@ value: (
                 onChange={handleChange}
                 sx={{
                   marginBottom: 2,
-                  backgroundColor: "#1e1e1e",
+                  backgroundColor: colors.surface,
                   borderRadius: "5px",
                   "& .MuiOutlinedInput-root": {
-                    "& fieldset": { borderColor: "#f39c12" },
-                    "&:hover fieldset": { borderColor: "#d68709" },
-                    "&.Mui-focused fieldset": { borderColor: "#f39c12" },
+                    "& fieldset": { borderColor: colors.accent },
+                    "&:hover fieldset": { borderColor: colors.accentHover },
+                    "&.Mui-focused fieldset": { borderColor: colors.accent },
                   },
-                  input: { color: "#fff" },
+                  input: { color: colors.white },
                 }}
-                InputLabelProps={{ style: { color: "#f39c12" } }}
+                InputLabelProps={{ style: { color: colors.accent } }}
                 required
               />
               <TextField
@@ -227,16 +228,16 @@ value: (
                 onChange={handleChange}
                 sx={{
                   marginBottom: 2,
-                  backgroundColor: "#1e1e1e",
+                  backgroundColor: colors.surface,
                   borderRadius: "5px",
                   "& .MuiOutlinedInput-root": {
-                    "& fieldset": { borderColor: "#f39c12" },
-                    "&:hover fieldset": { borderColor: "#d68709" },
-                    "&.Mui-focused fieldset": { borderColor: "#f39c12" },
+                    "& fieldset": { borderColor: colors.accent },
+                    "&:hover fieldset": { borderColor: colors.accentHover },
+                    "&.Mui-focused fieldset": { borderColor: colors.accent },
                   },
-                  input: { color: "#fff" },
+                  input: { color: colors.white },
                 }}
-                InputLabelProps={{ style: { color: "#f39c12" } }}
+                InputLabelProps={{ style: { color: colors.accent } }}
                 required
               />
 
@@ -244,11 +245,11 @@ value: (
                 type="submit"
                 variant="contained"
                 sx={{
-                  backgroundColor: "#f39c12",
-                  color: "#000",
+                  backgroundColor: colors.accent,
+                  color: colors.accentDarkText,
                   fontWeight: "bold",
                   padding: "12px 30px",
-                  "&:hover": { backgroundColor: "#d68709" },
+                  "&:hover": { backgroundColor: colors.accentHover },
                 }}
               >
                 Send Message

@@ -16,6 +16,7 @@ import {
 } from "@mui/icons-material";
 import { toast, ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
+import { colors, shadows } from "../theme";
 
 import AbrarImage from "./Abrar.png";
 import CV from "./Abrar_CV.pdf";
@@ -75,7 +76,7 @@ const Homepage = () => {
       <Box
         sx={{
           minHeight: "100vh",
-          backgroundColor: "#121212",
+          backgroundColor: colors.background,
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
@@ -96,7 +97,7 @@ const Homepage = () => {
           <Box>
             <Typography
               sx={{
-                color: "#f39c12",
+                color: colors.accent,
                 fontWeight: 600,
                 letterSpacing: 1.5,
                 mb: 1,
@@ -108,13 +109,13 @@ const Homepage = () => {
             <Typography
               variant="h3"
               sx={{
-                color: "#ffffff",
+                color: colors.white,
                 fontWeight: 800,
                 lineHeight: 1.2,
               }}
             >
               Hi, I am{" "}
-              <Box component="span" sx={{ color: "#f39c12" }}>
+              <Box component="span" sx={{ color: colors.accent }}>
                 Muhammad Abrar
               </Box>
             </Typography>
@@ -123,7 +124,7 @@ const Homepage = () => {
               variant="h5"
               sx={{
                 mt: 2,
-                color: "#f39c12",
+                color: colors.accent,
                 minHeight: "32px",
                 fontWeight: 600,
               }}
@@ -135,7 +136,7 @@ const Homepage = () => {
             <Typography
               sx={{
                 mt: 3,
-                color: "#ffffff",
+                color: colors.white,
                 maxWidth: "520px",
                 lineHeight: 1.7,
               }}
@@ -171,11 +172,11 @@ const Homepage = () => {
                   href={item.link}
                   target="_blank"
                   sx={{
-                    backgroundColor: "#f39c12",
-                    color: "#121212",
+                    backgroundColor: colors.accent,
+                    color: colors.background,
                     transition: "0.3s",
                     "&:hover": {
-                      backgroundColor: "#f39c12",
+                      backgroundColor: colors.accent,
                       transform: "translateY(-3px)",
                     },
                   }}
@@ -195,13 +196,13 @@ const Homepage = () => {
                 onClick={downloadCV}
                 startIcon={<FileDownload />}
                 sx={{
-                  backgroundColor: "#f39c12",
-                  color: "#121212",
+                  backgroundColor: colors.accent,
+                  color: colors.background,
                   px: 4,
                   py: 1.3,
                   fontWeight: 600,
                   "&:hover": {
-                    backgroundColor: "#f39c12",
+                    backgroundColor: colors.accent,
                   },
                 }}
               >
@@ -212,14 +213,14 @@ const Homepage = () => {
                 onClick={copyEmail}
                 startIcon={<ContentCopy />}
                 sx={{
-                  border: "2px solid #f39c12",
-                  color: "#f39c12",
+                  border: `2px solid ${colors.accent}`,
+                  color: colors.accent,
                   px: 4,
                   py: 1.3,
                   fontWeight: 600,
                   "&:hover": {
-                    backgroundColor: "#f39c12",
-                    color: "#121212",
+                    backgroundColor: colors.accent,
+                    color: colors.background,
                   },
                 }}
               >
@@ -239,9 +240,9 @@ const Homepage = () => {
               sx={{
                 borderRadius: "16px",
                 overflow: "hidden",
-                boxShadow: "0 15px 30px rgba(0,0,0,0.6)",
+                boxShadow: shadows.image,
                 maxWidth: "380px",
-                border: "2px solid #f39c12",
+                border: `2px solid ${colors.accent}`,
               }}
             >
               <img

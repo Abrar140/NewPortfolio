@@ -1,28 +1,29 @@
 import React from "react";
 import { Box, Typography, Button, Chip } from "@mui/material";
+import { colors, shadows } from "../theme";
 
 const Project = ({ project }) => {
   return (
     <Box
       sx={{
-        backgroundColor: "#1e1e1e",
+        backgroundColor: colors.surface,
         padding: "2rem",
         textAlign: "center",
-        boxShadow: "0px 4px 20px rgba(255, 255, 255, 0.1)",
+        boxShadow: shadows.light,
         display: "flex",
         flexDirection: "column",
         justifyContent: "space-between", // Ensures equal spacing
         minHeight: "380px", // Optional, can be removed for fully flexible height
         height: "auto", // Allows height to be determined by content
         "&:hover": {
-          boxShadow: "0px 4px 20px rgba(255, 255, 255, 0.2)",
+          boxShadow: shadows.strong,
         },
       }}
     >
       <Typography variant="h6" sx={{ fontWeight: "bold", mb: 2 }}>
         {project.name}
       </Typography>
-      <Typography variant="body2" sx={{ color: "#f39c12", mb: 2 }}>
+      <Typography variant="body2" sx={{ color: colors.accent, mb: 2 }}>
         {project.category}
       </Typography>
       <Typography variant="body2" sx={{ mb: 2 }}>
@@ -40,8 +41,8 @@ const Project = ({ project }) => {
               key={index}
               label={language}
               sx={{
-                backgroundColor: "#f39c12",
-                color: "#000",
+                backgroundColor: colors.accent,
+                color: colors.accentDarkText,
                 marginRight: "0.5rem",
                 marginBottom: "0.5rem",
               }}
@@ -55,12 +56,12 @@ const Project = ({ project }) => {
         <Button
           variant="contained"
           sx={{
-            backgroundColor: "#f39c12",
-            color: "#000",
+            backgroundColor: colors.accent,
+            color: colors.accentDarkText,
             padding: "0.8rem 2rem",
             fontSize: "1rem",
             fontWeight: "bold",
-            "&:hover": { backgroundColor: "#d68709" },
+            "&:hover": { backgroundColor: colors.accentHover },
             marginBottom: "1rem",
           }}
           href={project.codeLink}
@@ -69,16 +70,16 @@ const Project = ({ project }) => {
           View Code
         </Button>
       )}
-        {project.activeLink && (
+      {project.activeLink && (
         <Button
           variant="contained"
           sx={{
-            backgroundColor: "#f39c12",
-            color: "#000",
+            backgroundColor: colors.accent,
+            color: colors.accentDarkText,
             padding: "0.8rem 2rem",
             fontSize: "1rem",
             fontWeight: "bold",
-            "&:hover": { backgroundColor: "#d68709" },
+            "&:hover": { backgroundColor: colors.accentHover },
             marginBottom: "1rem",
           }}
           href={project.activeLink}
@@ -92,12 +93,12 @@ const Project = ({ project }) => {
         <Button
           variant="outlined"
           sx={{
-            borderColor: "#f39c12",
-            color: "#f39c12",
+            borderColor: colors.accent,
+            color: colors.accent,
             padding: "0.8rem 2rem",
             fontSize: "1rem",
             fontWeight: "bold",
-            "&:hover": { borderColor: "#d68709", color: "#d68709" },
+            "&:hover": { borderColor: colors.accentHover, color: colors.accentHover },
           }}
           href={project.videoLink}
           target="_blank"

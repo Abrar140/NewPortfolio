@@ -8,6 +8,7 @@ import {
   CardContent,
 } from "@mui/material";
 import Timeline from "./TimeLine";
+import { colors } from "../theme";
 
 const Resume = () => {
   const [activeTab, setActiveTab] = useState("biography");
@@ -156,8 +157,8 @@ const Resume = () => {
   return (
     <Box
       sx={{
-        backgroundColor: "#121212",
-        color: "#ffffff",
+        backgroundColor: colors.background,
+        color: colors.white,
         minHeight: "100vh",
         padding: { xs: "1rem", md: "2rem" },
         textAlign: "center",
@@ -182,7 +183,7 @@ const Resume = () => {
             key={tab.id}
             onClick={() => setActiveTab(tab.id)}
             sx={{
-              backgroundColor: activeTab === tab.id ? "#f39c12" : "#1e1e1e",
+              backgroundColor: activeTab === tab.id ? colors.accent : colors.surface,
               color: "white",
               px: { xs: 2, sm: 4 },
               py: 1,
@@ -204,7 +205,7 @@ const Resume = () => {
             <Grid item xs={12} sm={8} md={6} key={index}>
               <Card
                 sx={{
-                  backgroundColor: "#1e1e1e",
+                  backgroundColor: colors.surface,
                   color: "white",
                   p: { xs: 2, md: 3 },
                   textAlign: "center",
@@ -216,7 +217,7 @@ const Resume = () => {
                     {item.title}
                   </Typography>
                   {item.university && (
-                    <Typography variant="body2" sx={{ color: "#f39c12" }}>
+                    <Typography variant="body2" sx={{ color: colors.accent }}>
                       {item.university}
                     </Typography>
                   )}
@@ -224,7 +225,7 @@ const Resume = () => {
                     <Typography
                       variant="body2"
                       sx={{
-                        backgroundColor: "#f39c12",
+                        backgroundColor: colors.accent,
                         color: "black",
                         px: 2,
                         py: 0.5,
@@ -251,13 +252,13 @@ const Resume = () => {
                       variant="contained"
                       sx={{
                         mt: 2,
-                        backgroundColor: "#f39c12",
+                        backgroundColor: colors.accent,
                         color: "black",
                         borderRadius: "20px",
                         fontWeight: "bold",
                         textTransform: "none",
                         "&:hover": {
-                          backgroundColor: "#d68910",
+                          backgroundColor: colors.accentHover,
                         },
                       }}
                       href={item.link}

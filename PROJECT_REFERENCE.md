@@ -188,6 +188,14 @@ Use consistent URLs with trailing slashes where appropriate. Also search for a l
 
 Preserve this visual style unless the user explicitly requests a redesign.
 
+## Shared Theme and Colors
+
+- `src/theme.js` is the shared source for portfolio palette colors and reusable shadows.
+- Import `colors` for backgrounds, text, borders, accent states, and timeline colors.
+- Import `shadows` for card, hover, and image shadow values.
+- `src/main.jsx` wraps the application with the shared MUI `ThemeProvider`.
+- Add a new repeated color or shadow to `src/theme.js` instead of defining a new literal in JSX.
+
 ## Data Management
 
 There is no centralized profile or content data file. Content is currently hardcoded in JSX components. The main duplication points are:

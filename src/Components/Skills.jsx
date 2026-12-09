@@ -37,6 +37,7 @@ import {
   PiMicrosoftPowerpointLogo,
 } from "react-icons/pi"; // Microsoft icons
 import { useNavigate } from "react-router-dom";
+import { colors, shadows } from "../theme";
 
 const Skills = () => {
   const navigate = useNavigate();
@@ -44,14 +45,14 @@ const Skills = () => {
   return (
     <Box
       sx={{
-        backgroundColor: "#121212",
-        color: "#ffffff",
+        backgroundColor: colors.background,
+        color: colors.white,
         minHeight: "100vh",
         padding: "2rem",
         textAlign: "center",
       }}
     >
-      <Typography variant="h6" sx={{ color: "#f39c12", mb: 1 }}>
+      <Typography variant="h6" sx={{ color: colors.accent, mb: 1 }}>
         SKILLS
       </Typography>
       <Typography variant="h4" sx={{ fontWeight: "bold", mb: 2 }}>
@@ -70,13 +71,13 @@ const Skills = () => {
         <Grid item xs={12} sm={6} md={4}>
           <Card
             sx={{
-              backgroundColor: "#1e1e1e",
-              boxShadow: "0px 4px 20px rgba(255, 255, 255, 0.1)",
-              color: "#f39c12",
+              backgroundColor: colors.surface,
+              boxShadow: shadows.light,
+              color: colors.accent,
               textAlign: "center",
               py: 3,
               "&:hover": {
-                boxShadow: "0px 4px 20px rgba(255, 255, 255, 0.2)",
+                boxShadow: shadows.strong,
               },
             }}
           >
@@ -90,7 +91,7 @@ const Skills = () => {
                   justifyContent: "center",
                   gap: "1rem",
                   mb: 2,
-                  color: "#ffffff",
+                  color: colors.white,
                 }}
               >
                 <SiReact fontSize="2rem" title="React" />
@@ -108,13 +109,13 @@ const Skills = () => {
         <Grid item xs={12} sm={6} md={4}>
           <Card
             sx={{
-              backgroundColor: "#1e1e1e",
+              backgroundColor: colors.surface,
               textAlign: "center",
-              boxShadow: "0px 4px 20px rgba(255, 255, 255, 0.1)",
-              color: "#f39c12",
+              boxShadow: shadows.light,
+              color: colors.accent,
               py: 3,
               "&:hover": {
-                boxShadow: "0px 4px 20px rgba(255, 255, 255, 0.2)",
+                boxShadow: shadows.strong,
               },
             }}
           >
@@ -128,7 +129,7 @@ const Skills = () => {
                   justifyContent: "center",
                   gap: "1rem",
                   mb: 2,
-                  color: "#ffffff",
+                  color: colors.white,
                 }}
               >
                 <SiNodedotjs fontSize="2rem" title="Node.js" />
@@ -146,13 +147,13 @@ const Skills = () => {
         <Grid item xs={12} sm={6} md={4}>
           <Card
             sx={{
-              backgroundColor: "#1e1e1e",
+              backgroundColor: colors.surface,
               textAlign: "center",
-              boxShadow: "0px 4px 20px rgba(255, 255, 255, 0.1)",
-              color: "#f39c12",
+              boxShadow: shadows.light,
+              color: colors.accent,
               py: 3,
               "&:hover": {
-                boxShadow: "0px 4px 20px rgba(255, 255, 255, 0.2)",
+                boxShadow: shadows.strong,
               },
             }}
           >
@@ -166,7 +167,7 @@ const Skills = () => {
                   justifyContent: "center",
                   gap: "1rem",
                   mb: 2,
-                  color: "#ffffff",
+                  color: colors.white,
                 }}
               >
                 <SiMongodb fontSize="2rem"  title="MongoDB"/>
@@ -182,13 +183,13 @@ const Skills = () => {
         <Grid item xs={12} sm={6} md={4}>
           <Card
             sx={{
-              backgroundColor: "#1e1e1e",
+              backgroundColor: colors.surface,
               textAlign: "center",
-              boxShadow: "0px 4px 20px rgba(255, 255, 255, 0.1)",
-              color: "#f39c12",
+              boxShadow: shadows.light,
+              color: colors.accent,
               py: 3,
               "&:hover": {
-                boxShadow: "0px 4px 20px rgba(255, 255, 255, 0.2)",
+                boxShadow: shadows.strong,
               },
             }}
           >
@@ -202,7 +203,7 @@ const Skills = () => {
                   justifyContent: "center",
                   gap: "1rem",
                   mb: 2,
-                  color: "#ffffff",
+                  color: colors.white,
                 }}
               >
                 <SiJavascript fontSize="2rem" title="JavaScript" />
@@ -219,13 +220,13 @@ const Skills = () => {
         <Grid item xs={12} sm={6} md={4}>
           <Card
             sx={{
-              backgroundColor: "#1e1e1e",
+              backgroundColor: colors.surface,
               textAlign: "center",
-              boxShadow: "0px 4px 20px rgba(255, 255, 255, 0.1)",
-              color: "#f39c12",
+              boxShadow: shadows.light,
+              color: colors.accent,
               py: 3,
               "&:hover": {
-                boxShadow: "0px 4px 20px rgba(255, 255, 255, 0.2)",
+                boxShadow: shadows.strong,
               },
             }}
           >
@@ -239,7 +240,7 @@ const Skills = () => {
                   justifyContent: "center",
                   gap: "1rem",
                   mb: 2,
-                  color: "#ffffff",
+                  color: colors.white,
                 }}
               >
                 <SiGit fontSize="2rem"  title="Git"/>
@@ -256,13 +257,13 @@ const Skills = () => {
         <Grid item xs={12} sm={6} md={4}>
           <Card
             sx={{
-              backgroundColor: "#1e1e1e",
+              backgroundColor: colors.surface,
               textAlign: "center",
-              boxShadow: "0px 4px 20px rgba(255, 255, 255, 0.1)",
-              color: "#f39c12",
+              boxShadow: shadows.light,
+              color: colors.accent,
               py: 3,
               "&:hover": {
-                boxShadow: "0px 4px 20px rgba(255, 255, 255, 0.2)",
+                boxShadow: shadows.strong,
               },
             }}
           >
@@ -276,7 +277,7 @@ const Skills = () => {
                   justifyContent: "center",
                   gap: "1rem",
                   mb: 2,
-                  color: "#ffffff",
+                  color: colors.white,
                 }}
               >
                 <SiFigma fontSize="2rem" title="Figma" />
@@ -289,13 +290,13 @@ const Skills = () => {
         <Grid item xs={12} sm={6} md={4}>
           <Card
             sx={{
-              backgroundColor: "#1e1e1e",
+              backgroundColor: colors.surface,
               textAlign: "center",
-              boxShadow: "0px 4px 20px rgba(255, 255, 255, 0.1)",
-              color: "#f39c12",
+              boxShadow: shadows.light,
+              color: colors.accent,
               py: 3,
               "&:hover": {
-                boxShadow: "0px 4px 20px rgba(255, 255, 255, 0.2)",
+                boxShadow: shadows.strong,
               },
             }}
           >
@@ -309,7 +310,7 @@ const Skills = () => {
                   justifyContent: "center",
                   gap: "1rem",
                   mb: 2,
-                  color: "#ffffff",
+                  color: colors.white,
                 }}
               >
                 <PiMicrosoftWordLogo fontSize="2rem"  title="Microsoft Word"/>
@@ -326,12 +327,12 @@ const Skills = () => {
         onClick={() => navigate("/contact")}
         sx={{
           mt: 4,
-          backgroundColor: "#f39c12",
-          color: "#000",
+          backgroundColor: colors.accent,
+          color: colors.accentDarkText,
           padding: "0.8rem 2rem",
           fontSize: "1rem",
           fontWeight: "bold",
-          "&:hover": { backgroundColor: "#d68709" },
+          "&:hover": { backgroundColor: colors.accentHover },
         }}
       >
         Talk to me
