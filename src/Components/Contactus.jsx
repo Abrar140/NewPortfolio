@@ -102,7 +102,7 @@ const Contact = () => {
                 title: "LinkedIn",
                 value: (
                   <a
-      href="https://www.linkedin.com/in/muhammad-abrar-07315a290"
+      href="https://www.linkedin.com/in/muhammad-abrar-07315a290/"
       target="_blank"
       rel="noopener noreferrer"
       style={{ color: "#fff", textDecoration: "none" }}

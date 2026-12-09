@@ -21,12 +21,12 @@ import AbrarImage from "./Abrar.png";
 import CV from "./Abrar_CV.pdf";
 
 const jobTitles = [
-  "Software Engineer",
-  "Frontend Developer",
-  "Backend Developer",
+  "Junior Software Developer",
+  "Java Developer",
+  "Angular Developer",
   "Full Stack Developer",
-  "MERN Stack Developer",
   "MEAN Stack Developer",
+  "MERN Stack Developer",
 ];
 
 const typingSpeed = 100;
@@ -140,9 +140,10 @@ const Homepage = () => {
                 lineHeight: 1.7,
               }}
             >
-              Passionate about web development. Seeking opportunities to
-              innovate, build scalable applications, and grow as a
-              professional developer.
+              Passionate Software Engineer with experience building and enhancing
+              enterprise applications across frontend, backend, databases, and
+              automated testing. I enjoy solving real-world problems and growing
+              through continuous learning and collaborative development.
             </Typography>
 
             {/* SOCIAL ICONS */}
@@ -150,7 +151,7 @@ const Homepage = () => {
               {[
                 {
                   icon: <LinkedIn />,
-                  link: "https://linkedin.com/in/muhammad-abrar-07315a290",
+                  link: "https://www.linkedin.com/in/muhammad-abrar-07315a290/",
                 },
                 {
                   icon: <Email />,

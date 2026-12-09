@@ -25,7 +25,7 @@ const Resume = () => {
       {
         title: "Introduction",
         description:
-           "Hello! I’m Muhammad Abrar, a passionate web and software developer with a keen interest in creating innovative solutions and driving technological advancements. My journey in the tech world has been fueled by a love for problem-solving and a dedication to building user-friendly applications.\n\nI am also interested in Machine Learning, Artificial Intelligence, and Image Processing. I have started learning new concepts in these fields and look forward to exploring them further.",
+           "Hello! I’m Muhammad Abrar, a Software Engineering graduate from COMSATS University Islamabad and a Junior Software Developer at Contour Software. I am passionate about building reliable, scalable enterprise applications and solving real-world problems.\n\nMy experience spans Java, Angular, JavaScript, .NET, SQL Server, REST APIs, and automated API/UI testing with Karate and Cypress. I enjoy continuous learning, collaborative development, and writing maintainable software.",
       },
     ],
     education: [
@@ -50,10 +50,16 @@ const Resume = () => {
     ],
     experience: [
       {
-        title: "Trainee Software Developer",
-        university: "CONTOUR Software, Jonas Construction",
-        year: "September 2025 - Present",
-        description: "During my internship at CONTOUR Software, I received hands-on training in Angular and .NET, building a strong foundation in full-stack web development. I was responsible for writing and maintaining unit tests for backend services within Jonas Document, ensuring reliability and code quality. I also assisted with the Angular migration for Jonas Document and contributed to various projects, including Apps Admin and Shared Modules, helping to improve functionality and maintainability."
+        title: "Junior Software Developer",
+        university: "Contour Software",
+        year: "May 2026 - Present",
+        description: "Contributing to the development, enhancement, and maintenance of large-scale enterprise software applications. Working across frontend, backend, database, and testing activities using Java, Angular, JavaScript, 4GL, SQL Server, Karate, Cypress, Git, and REST APIs. Developed features for Classic CIS and CIS7 and performed debugging, API/UI testing, regression testing, integration testing, and defect resolution.",
+      },
+      {
+        title: "Junior Software Engineer",
+        university: "Harris Computer - NorthStar Utilities Solutions",
+        year: "February 2026 - Present",
+        description: "Working with NorthStar Utilities Solutions on enterprise utility software in a collaborative engineering environment.",
       },
       {
         title: "Software Engineer Intern",
@@ -68,6 +74,12 @@ const Resume = () => {
         year: "2024 - 2025",
         description:
           "During my internship at PWWF, I contributed to digitalizing their systems by developing and managing the E-Letters and Academia Connect modules. I worked on streamlining the flow of letters across various departments, tracking their statuses, and managing organizational expenses. Additionally, I helped design web portals for admin, schools, and teachers while integrating a mobile application for students, enabling efficient management of courses, student progress, and resources.",
+      },
+      {
+        title: "Software Engineering Trainee",
+        university: "Contour Software",
+        year: "September 2025 - April 2026",
+        description: "Strengthened skills in .NET, Java, and Angular development. Contributed to Angular frontend development, unit testing, migration from Angular 17 to 19, .NET and Java backend APIs, and Java workflow testing.",
       },
     ],
     achievements: [
@@ -124,6 +136,19 @@ const Resume = () => {
         year: "Jan 2026",
       description:"This certification reflects proficiency in clear, structured, and professional communication practices.",
         link:  "https://drive.google.com/file/d/18qps65TPaQf-uMz7j_DbMZ6uVk20cxTD/view",
+      },
+      {
+        title: "AI Fluency Certificate",
+        university: "Contour Software",
+        year: "Feb 2026",
+        description: "Awarded the AI Fluency Certificate for demonstrating a comprehensive understanding of Artificial Intelligence concepts, tools, and applications, and for successfully integrating AI solutions into software development projects.",
+        link: "https://drive.google.com/file/d/1ajVO36O62j3LQNT5oKFLKoG1pMIZztfp/view?usp=sharing",
+      },
+      {
+        title: "AI Fluency: Framework & Foundations",
+        university: "Professional Certification",
+        year: "2026",
+        description: "Certification covering foundational AI fluency, responsible AI frameworks, and practical use of AI concepts.",
       },
     ],
   };
