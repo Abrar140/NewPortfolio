@@ -11,12 +11,15 @@ import {
   Button,
 } from "@mui/material";
 import MenuIcon from "@mui/icons-material/Menu";
+import LightModeOutlinedIcon from "@mui/icons-material/LightModeOutlined";
+import DarkModeOutlinedIcon from "@mui/icons-material/DarkModeOutlined";
 import { Link, NavLink } from "react-router-dom";
-import { colors } from "../theme";
+import { colors, useThemeMode } from "../theme";
 import { useState } from "react";
 
 const NavBar = () => {
   const [anchorEl, setAnchorEl] = useState(null);
+  const { mode, toggleTheme } = useThemeMode();
   const theme = useTheme();
   const isMobile = useMediaQuery(theme.breakpoints.down("md"));
 
@@ -34,7 +37,10 @@ const NavBar = () => {
       sx={{
         top: 0,
         zIndex: 1100,
-        backgroundColor: "rgba(8, 17, 31, 0.88)",
+        backgroundColor:
+          mode === "light"
+            ? "rgba(245, 248, 252, 0.92)"
+            : "rgba(8, 17, 31, 0.88)",
         backdropFilter: "blur(18px)",
         borderBottom: `1px solid ${colors.border}`,
         boxShadow: "0 8px 30px rgba(2, 8, 23, 0.18)",
@@ -177,19 +183,65 @@ const NavBar = () => {
             >
               Contact Me
             </Button>
+            {/* Theme Toggle Button */}
+            <IconButton
+              onClick={toggleTheme}
+              sx={{
+                ml: 1,
+                width: 42,
+                height: 42,
+                color: colors.accent,
+                border: `1px solid ${colors.border}`,
+                backgroundColor:
+                  mode === "light" ? "rgba(2, 132, 199, 0.10)" : "rgba(56, 189, 248, 0.10)",
+              }}
+              color="inherit"
+              aria-label="toggle theme"
+            >
+              {mode === "dark" ? (
+                <LightModeOutlinedIcon />
+              ) : (
+                <DarkModeOutlinedIcon />
+              )}
+            </IconButton>
           </Box>
         )}
 
         {/* Mobile Navigation */}
         {isMobile && (
-          <>
+          <Box sx={{ display: "flex", alignItems: "center", gap: 0.5 }}>
             <IconButton
               color="inherit"
               aria-label="menu"
               onClick={handleMenuOpen}
-              sx={{ fontSize: "24px" }}
+              sx={{
+                fontSize: "24px",
+                color: colors.white,
+                border: `1px solid ${colors.border}`,
+                backgroundColor:
+                  mode === "light"
+                    ? "rgba(15, 23, 42, 0.04)"
+                    : "rgba(148, 163, 184, 0.06)",
+              }}
             >
               <MenuIcon />
+            </IconButton>
+            <IconButton
+              onClick={toggleTheme}
+              color="inherit"
+              aria-label="toggle theme"
+              sx={{
+                width: 42,
+                height: 42,
+                color: colors.accent,
+                border: `1px solid ${colors.border}`,
+                backgroundColor:
+                  mode === "light"
+                    ? "rgba(2, 132, 199, 0.10)"
+                    : "rgba(56, 189, 248, 0.10)",
+              }}
+            >
+              {mode === "dark" ? <LightModeOutlinedIcon /> : <DarkModeOutlinedIcon />}
             </IconButton>
             <Menu
               anchorEl={anchorEl}
@@ -224,8 +276,11 @@ const NavBar = () => {
               >
                 Contact Me
               </MenuItem>
+              <MenuItem onClick={toggleTheme} sx={{ cursor: "pointer" }}>
+                Toggle Theme
+              </MenuItem>
             </Menu>
-          </>
+          </Box>
         )}
       </Toolbar>
     </AppBar>

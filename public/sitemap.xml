@@ -4,25 +4,30 @@
     <loc>https://abrarportfolio-two.vercel.app/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://abrarportfolio-two.vercel.app/introduction</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://abrarportfolio-two.vercel.app/skills</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://abrarportfolio-two.vercel.app/myprojects</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://abrarportfolio-two.vercel.app/contact</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <lastmod>2026-12-11</lastmod>
   </url>
 </urlset>

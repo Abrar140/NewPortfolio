@@ -1,5 +1,5 @@
 import { BrowserRouter as Router, 
-  Routes, Route, useLocation
+  Routes, Route, useLocation, Navigate
 
  } from "react-router-dom";
 import NavBar from "./Components/NavBar";
@@ -25,6 +25,7 @@ const AppRoutes = () => {
           <Route path="/skills" element={<Skills />} />
           <Route path="/myprojects" element={<MyProjects />} />
           <Route path="/contact" element={<ContactUs />} />
+          <Route path="*" element={<Navigate replace to="/" />} />
         </Routes>
       </main>
     </>

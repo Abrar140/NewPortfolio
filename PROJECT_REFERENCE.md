@@ -175,6 +175,21 @@ The latest personal details are distributed across several files. When a profile
 
 Use consistent URLs with trailing slashes where appropriate. Also search for a link or value before assuming only one copy exists.
 
+## SEO and Search-Engine Maintenance
+
+- `src/Components/SEO.jsx` is the route-level metadata source. Its `routeMetadata` object controls page title, description, keywords, and Schema.org page type for each route.
+- When adding or removing a React route, update all of the following together:
+  - Add/remove the route in `src/App.jsx`.
+  - Add/remove its metadata entry in `routeMetadata` in `src/Components/SEO.jsx`.
+  - Add/remove its URL in `public/sitemap.xml`.
+  - Keep `robots.txt` pointing to the live sitemap.
+  - Update canonical and social URLs if the live domain changes.
+- When changing a name, role, location, education, experience, social profile, or primary skill list, update the matching values in `SEO.jsx`, `index.html`, visible components, and `PROJECT_REFERENCE.md`.
+- When changing a project name, description, technologies, live URL, or repository URL, update `src/Components/MyProject.jsx` and review the project metadata and descriptions in `src/Components/SEO.jsx`.
+- Keep `public/robots.txt`, `public/sitemap.xml`, `index.html`, and `vercel.json` in production so direct route requests and crawlers can access the SPA correctly.
+- Update sitemap `<lastmod>` dates only when relevant page content changes; use ISO date format `YYYY-MM-DD`.
+- Use unique page titles and descriptions for indexed routes. Unknown routes should be redirected or marked `noindex`; do not add them to the sitemap.
+
 ## Visual and Styling Conventions
 
 - Dark background: commonly `#121212`.
@@ -198,6 +213,14 @@ Preserve this visual style unless the user explicitly requests a redesign.
 - Import `shadows` for card, hover, and image shadow values.
 - `src/main.jsx` wraps the application with the shared MUI `ThemeProvider`.
 - Add a new repeated color or shadow to `src/theme.js` instead of defining a new literal in JSX.
+
+## Light and Dark Mode
+
+- `src/theme.js` provides both dark and light palette definitions.
+- `ThemeModeProvider` creates the active MUI theme and persists the selected mode in `localStorage`.
+- The selected mode is stored under `portfolio-theme` and restored on the next visit.
+- The navigation bar provides sun/moon toggle controls on desktop and mobile.
+- Components should continue using `colors` from `src/theme.js` so both modes remain consistent.
 
 ## Data Management
 
