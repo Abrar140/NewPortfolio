@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import {
   Box,
   Typography,
@@ -112,6 +112,7 @@ const Homepage = () => {
 
             <Typography
               variant="h3"
+              component="h1"
               sx={{
                 color: colors.white,
                 fontWeight: 800,

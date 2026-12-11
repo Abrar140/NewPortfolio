@@ -58,7 +58,7 @@ const Skills = () => {
       <Typography variant="h6" sx={{ color: colors.accent, mb: 1.5, fontSize: "12px", letterSpacing: "0.16em" }}>
         SKILLS
       </Typography>
-      <Typography variant="h4" sx={{ fontWeight: 800, mb: 1.5, fontSize: { xs: "32px", md: "42px" } }}>
+      <Typography variant="h4" component="h1" sx={{ fontWeight: 800, mb: 1.5, fontSize: { xs: "32px", md: "42px" } }}>
         What I Can Do
       </Typography>
       <Typography

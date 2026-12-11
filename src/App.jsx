@@ -1,6 +1,5 @@
-
 import { BrowserRouter as Router, 
-  Routes, Route
+  Routes, Route, useLocation
 
  } from "react-router-dom";
 import NavBar from "./Components/NavBar";
@@ -9,13 +8,17 @@ import Homepage from "./Components/Home";
 import Skills from "./Components/Skills";
 import MyProjects from "./Components/MyProject";
 import Introduction from "./Components/Introduction";
+import SEO from "./Components/SEO";
 import "./App.css"; // Import global styles
 
-const App = () => {
+const AppRoutes = () => {
+  const { pathname } = useLocation();
+
   return (
-    <Router>
-      <div className="App">
-        <NavBar /> 
+    <>
+      <SEO pathname={pathname} />
+      <NavBar />
+      <main>
         <Routes>
           <Route path="/" element={<Homepage />} />
           <Route path="/introduction" element={<Introduction />} />
@@ -23,7 +26,15 @@ const App = () => {
           <Route path="/myprojects" element={<MyProjects />} />
           <Route path="/contact" element={<ContactUs />} />
         </Routes>
-      </div>
+      </main>
+    </>
+  );
+};
+
+const App = () => {
+  return (
+    <Router>
+      <AppRoutes />
     </Router>
   );
 };

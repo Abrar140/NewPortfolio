@@ -1,5 +1,5 @@
-import React, { useState } from "react";
-import { TextField, Button, Typography, Box, Grid, Link } from "@mui/material";
+import { useState } from "react";
+import { TextField, Button, Typography, Box, Grid } from "@mui/material";
 import {
   Email,
   Phone,
@@ -60,6 +60,7 @@ const Contact = () => {
         </Typography>
         <Typography
           variant="h4"
+          component="h1"
           sx={{ marginBottom: 1.5, color: colors.white, fontWeight: 800, fontSize: { xs: "32px", md: "42px" } }}
         >
           Get in Touch

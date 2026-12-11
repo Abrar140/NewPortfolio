@@ -1,4 +1,3 @@
-import React, { useState } from "react";
 import {
   AppBar,
   Toolbar,
@@ -14,6 +13,7 @@ import {
 import MenuIcon from "@mui/icons-material/Menu";
 import { Link, NavLink } from "react-router-dom";
 import { colors } from "../theme";
+import { useState } from "react";
 
 const NavBar = () => {
   const [anchorEl, setAnchorEl] = useState(null);

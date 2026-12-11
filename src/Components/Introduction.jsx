@@ -181,7 +181,7 @@ const Resume = () => {
         >
           ABOUT MY JOURNEY
         </Typography>
-        <Typography variant="h4" sx={{ fontWeight: 800, mb: 1.5, fontSize: { xs: "32px", md: "42px" } }}>
+        <Typography variant="h4" component="h1" sx={{ fontWeight: 800, mb: 1.5, fontSize: { xs: "32px", md: "42px" } }}>
           Information About Me
         </Typography>
         <Box sx={{ width: 54, height: 3, borderRadius: 99, background: colors.accent, mx: "auto", mb: 4 }} />

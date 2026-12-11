@@ -1,4 +1,3 @@
-import React from "react";
 import { Box, Typography, Grid } from "@mui/material";
 import Project from "./Project";
 import { colors } from "../theme";
@@ -102,7 +101,7 @@ const MyProjects = () => {
       <Typography variant="h6" sx={{ color: colors.accent, mb: 1.5, fontSize: "12px", letterSpacing: "0.16em" }}>
         MY PROJECTS
       </Typography>
-      <Typography variant="h4" sx={{ fontWeight: 800, mb: 1.5, fontSize: { xs: "32px", md: "42px" } }}>
+      <Typography variant="h4" component="h1" sx={{ fontWeight: 800, mb: 1.5, fontSize: { xs: "32px", md: "42px" } }}>
         Some of My Projects
       </Typography>
       <Typography variant="body1" sx={{ maxWidth: "620px", mx: "auto", mb: 5, color: colors.mutedText, lineHeight: 1.8 }}>
