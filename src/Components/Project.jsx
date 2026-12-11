@@ -6,33 +6,40 @@ const Project = ({ project }) => {
   return (
     <Box
       sx={{
-        backgroundColor: colors.surface,
-        padding: "2rem",
-        textAlign: "center",
+        background:
+          `linear-gradient(145deg, ${colors.surface} 0%, ${colors.surfaceSoft || colors.surfaceElevated} 100%)`,
+        border: `1px solid ${colors.border}`,
+        borderRadius: "20px",
+        padding: { xs: "1.5rem", md: "2rem" },
+        textAlign: "left",
         boxShadow: shadows.light,
         display: "flex",
         flexDirection: "column",
-        justifyContent: "space-between", // Ensures equal spacing
-        minHeight: "380px", // Optional, can be removed for fully flexible height
-        height: "auto", // Allows height to be determined by content
+        justifyContent: "space-between",
+        minHeight: "390px",
+        height: "100%",
+        transition:
+          "transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease",
         "&:hover": {
+          transform: "translateY(-6px)",
+          borderColor: "rgba(56, 189, 248, 0.28)",
           boxShadow: shadows.strong,
         },
       }}
     >
-      <Typography variant="h6" sx={{ fontWeight: "bold", mb: 2 }}>
+      <Typography variant="h6" sx={{ fontWeight: 800, mb: 1.5, textAlign: "left" }}>
         {project.name}
       </Typography>
-      <Typography variant="body2" sx={{ color: colors.accent, mb: 2 }}>
+      <Typography variant="body2" sx={{ color: colors.accent, mb: 2, fontWeight: 700, textAlign: "left" }}>
         {project.category}
       </Typography>
-      <Typography variant="body2" sx={{ mb: 2 }}>
+      <Typography variant="body2" sx={{ mb: 2.5, color: colors.mutedText, lineHeight: 1.75, textAlign: "left" }}>
         {project.description}
       </Typography>
 
       {/* Display the languages */}
       <Box sx={{ mb: 2 }}>
-        <Typography variant="body2" sx={{ fontWeight: "bold", mb: 1 }}>
+        <Typography variant="body2" sx={{ fontWeight: 700, mb: 1.5, textAlign: "left" }}>
           Languages:
         </Typography>
         <Box>
@@ -41,8 +48,10 @@ const Project = ({ project }) => {
               key={index}
               label={language}
               sx={{
-                backgroundColor: colors.accent,
-                color: colors.accentDarkText,
+                borderRadius: "999px",
+                border: `1px solid ${colors.border}`,
+                backgroundColor: "rgba(56, 189, 248, 0.08)",
+                color: colors.accent,
                 marginRight: "0.5rem",
                 marginBottom: "0.5rem",
               }}
@@ -98,7 +107,10 @@ const Project = ({ project }) => {
             padding: "0.8rem 2rem",
             fontSize: "1rem",
             fontWeight: "bold",
-            "&:hover": { borderColor: colors.accentHover, color: colors.accentHover },
+            "&:hover": {
+              borderColor: colors.accentHover,
+              color: colors.accentHover,
+            },
           }}
           href={project.videoLink}
           target="_blank"

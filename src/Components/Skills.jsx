@@ -45,28 +45,31 @@ const Skills = () => {
   return (
     <Box
       sx={{
-        backgroundColor: colors.background,
+        background:
+          `radial-gradient(circle at 50% 0%, rgba(56, 189, 248, 0.07), transparent 24%), ${colors.background}`,
         color: colors.white,
         minHeight: "100vh",
-        padding: "2rem",
+        px: { xs: 2, sm: 3, md: 4 },
+        py: { xs: 6, md: 8 },
         textAlign: "center",
       }}
     >
-      <Typography variant="h6" sx={{ color: colors.accent, mb: 1 }}>
+      <Box sx={{ maxWidth: "1180px", mx: "auto" }}>
+      <Typography variant="h6" sx={{ color: colors.accent, mb: 1.5, fontSize: "12px", letterSpacing: "0.16em" }}>
         SKILLS
       </Typography>
-      <Typography variant="h4" sx={{ fontWeight: "bold", mb: 2 }}>
+      <Typography variant="h4" sx={{ fontWeight: 800, mb: 1.5, fontSize: { xs: "32px", md: "42px" } }}>
         What I Can Do
       </Typography>
       <Typography
         variant="body1"
-        sx={{ maxWidth: "600px", mx: "auto", mb: 4 }}
+        sx={{ maxWidth: "620px", mx: "auto", mb: 5, color: colors.mutedText, lineHeight: 1.8 }}
       >
         If you want any of the following services, please go to the contact
         section where you can find some of the platforms where I am available.
       </Typography>
 
-      <Grid container spacing={3} justifyContent="center">
+      <Grid container spacing={{ xs: 3, md: 3.5 }} justifyContent="center">
         {/* Frontend Languages Block */}
         <Grid item xs={12} sm={6} md={4}>
           <Card
@@ -76,6 +79,7 @@ const Skills = () => {
               color: colors.accent,
               textAlign: "center",
               py: 3,
+              borderRadius: "12px",
               "&:hover": {
                 boxShadow: shadows.strong,
               },
@@ -114,6 +118,7 @@ const Skills = () => {
               boxShadow: shadows.light,
               color: colors.accent,
               py: 3,
+              borderRadius: "12px",
               "&:hover": {
                 boxShadow: shadows.strong,
               },
@@ -138,6 +143,7 @@ const Skills = () => {
                 <SiSupabase fontSize="2rem" title="Supabase" />
                 <SiNestjs fontSize="2rem" title="NestJS" />
                 <SiDotnet fontSize="2rem" title=".NET" />
+                <DiJava fontSize="2rem" title="Java" />
               </Box>
             </CardContent>
           </Card>
@@ -152,6 +158,7 @@ const Skills = () => {
               boxShadow: shadows.light,
               color: colors.accent,
               py: 3,
+              borderRadius: "12px",
               "&:hover": {
                 boxShadow: shadows.strong,
               },
@@ -188,6 +195,7 @@ const Skills = () => {
               boxShadow: shadows.light,
               color: colors.accent,
               py: 3,
+              borderRadius: "12px",
               "&:hover": {
                 boxShadow: shadows.strong,
               },
@@ -225,6 +233,7 @@ const Skills = () => {
               boxShadow: shadows.light,
               color: colors.accent,
               py: 3,
+              borderRadius: "12px",
               "&:hover": {
                 boxShadow: shadows.strong,
               },
@@ -262,6 +271,7 @@ const Skills = () => {
               boxShadow: shadows.light,
               color: colors.accent,
               py: 3,
+              borderRadius: "12px",
               "&:hover": {
                 boxShadow: shadows.strong,
               },
@@ -295,6 +305,7 @@ const Skills = () => {
               boxShadow: shadows.light,
               color: colors.accent,
               py: 3,
+              borderRadius: "12px",
               "&:hover": {
                 boxShadow: shadows.strong,
               },
@@ -337,6 +348,7 @@ const Skills = () => {
       >
         Talk to me
       </Button>
+      </Box>
     </Box>
   );
 };

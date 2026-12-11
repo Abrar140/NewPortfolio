@@ -12,7 +12,7 @@ import {
   Button,
 } from "@mui/material";
 import MenuIcon from "@mui/icons-material/Menu";
-import { Link } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 import { colors } from "../theme";
 
 const NavBar = () => {
@@ -30,64 +30,150 @@ const NavBar = () => {
 
   return (
     <AppBar
-      position="static"
+      position="sticky"
       sx={{
-        backgroundColor: colors.accent,
-        borderBottom: `2px solid ${colors.accent}`,
+        top: 0,
+        zIndex: 1100,
+        backgroundColor: "rgba(8, 17, 31, 0.88)",
+        backdropFilter: "blur(18px)",
+        borderBottom: `1px solid ${colors.border}`,
+        boxShadow: "0 8px 30px rgba(2, 8, 23, 0.18)",
       }}
     >
       <Toolbar
         sx={{
+          maxWidth: "1180px",
+          width: "100%",
+          mx: "auto",
+          minHeight: { xs: "68px", md: "76px" },
+          px: { xs: 2, sm: 3 },
           display: "flex",
           justifyContent: "space-between",
           alignItems: "center",
         }}
       >
-        {/* Left-aligned title */}
-        <Typography variant="h6" sx={{ fontSize: "24px" }}>
-          Muhammad Abrar
+        <Typography
+          component={Link}
+          to="/"
+          variant="h6"
+          sx={{
+            color: colors.white,
+            textDecoration: "none",
+            fontSize: { xs: "18px", md: "20px" },
+            letterSpacing: "-0.02em",
+          }}
+        >
+          Muhammad{" "}
+          <Box component="span" sx={{ color: colors.accent }}>
+            Abrar
+          </Box>
         </Typography>
 
         {/* Desktop Navigation */}
         {!isMobile && (
-          <Box sx={{ display: "flex", gap: 2 }}>
+          <Box sx={{ display: "flex", gap: 0.5, alignItems: "center" }}>
             <Button
-              component={Link}
+              component={NavLink}
               to="/"
               color="inherit"
-              sx={{ fontSize: "18px" }}
+              sx={{
+                fontSize: "15px",
+                color: colors.mutedText,
+                px: 1.5,
+                borderRadius: "10px",
+                "&.active": {
+                  color: colors.accent,
+                  backgroundColor: "rgba(56, 189, 248, 0.08)",
+                },
+                "&:hover": {
+                  color: colors.white,
+                  backgroundColor: "rgba(148, 163, 184, 0.08)",
+                },
+              }}
             >
               Home
             </Button>
             <Button
-              component={Link}
+              component={NavLink}
               to="/introduction"
               color="inherit"
-              sx={{ fontSize: "18px" }}
+              sx={{
+                fontSize: "15px",
+                color: colors.mutedText,
+                px: 1.5,
+                borderRadius: "10px",
+                "&.active": {
+                  color: colors.accent,
+                  backgroundColor: "rgba(56, 189, 248, 0.08)",
+                },
+                "&:hover": {
+                  color: colors.white,
+                  backgroundColor: "rgba(148, 163, 184, 0.08)",
+                },
+              }}
             >
               About Me
             </Button>
             <Button
-              component={Link}
+              component={NavLink}
               to="/skills"
               color="inherit"
-              sx={{ fontSize: "18px" }}
+              sx={{
+                fontSize: "15px",
+                color: colors.mutedText,
+                px: 1.5,
+                borderRadius: "10px",
+                "&.active": {
+                  color: colors.accent,
+                  backgroundColor: "rgba(56, 189, 248, 0.08)",
+                },
+                "&:hover": {
+                  color: colors.white,
+                  backgroundColor: "rgba(148, 163, 184, 0.08)",
+                },
+              }}
             >
               Skills
             </Button>
             <Button
-              component={Link}
+              component={NavLink}
               to="/myprojects"
               color="inherit"
-              sx={{ fontSize: "18px" }}
+              sx={{
+                fontSize: "15px",
+                color: colors.mutedText,
+                px: 1.5,
+                borderRadius: "10px",
+                "&.active": {
+                  color: colors.accent,
+                  backgroundColor: "rgba(56, 189, 248, 0.08)",
+                },
+                "&:hover": {
+                  color: colors.white,
+                  backgroundColor: "rgba(148, 163, 184, 0.08)",
+                },
+              }}
             >
               Projects
             </Button>
             <Button
-              component={Link}
+              component={NavLink}
               to="/contact"
               color="inherit"
-              sx={{ fontSize: "18px" }}
+              sx={{
+                fontSize: "15px",
+                color: colors.mutedText,
+                px: 1.5,
+                borderRadius: "10px",
+                "&.active": {
+                  color: colors.accent,
+                  backgroundColor: "rgba(56, 189, 248, 0.08)",
+                },
+                "&:hover": {
+                  color: colors.white,
+                  backgroundColor: "rgba(148, 163, 184, 0.08)",
+                },
+              }}
             >
               Contact Me
             </Button>

@@ -191,6 +191,9 @@ Preserve this visual style unless the user explicitly requests a redesign.
 ## Shared Theme and Colors
 
 - `src/theme.js` is the shared source for portfolio palette colors and reusable shadows.
+- The site uses a modern navy/dark-blue visual system with a cyan accent.
+- The navbar uses a sticky, translucent glass-style header.
+- Main pages use centered maximum-width containers, radial background accents, consistent 12-20px radii, restrained borders, and responsive spacing.
 - Import `colors` for backgrounds, text, borders, accent states, and timeline colors.
 - Import `shadows` for card, hover, and image shadow values.
 - `src/main.jsx` wraps the application with the shared MUI `ThemeProvider`.

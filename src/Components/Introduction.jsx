@@ -51,21 +51,35 @@ const Resume = () => {
     ],
     experience: [
       {
-        title: "Junior Software Developer",
-        university: "Contour Software",
-        year: "May 2026 - Present",
-        description: "Contributing to the development, enhancement, and maintenance of large-scale enterprise software applications. Working across frontend, backend, database, and testing activities using Java, Angular, JavaScript, 4GL, SQL Server, Karate, Cypress, Git, and REST APIs. Developed features for Classic CIS and CIS7 and performed debugging, API/UI testing, regression testing, integration testing, and defect resolution.",
-      },
-      {
         title: "Junior Software Engineer",
         university: "Harris Computer - NorthStar Utilities Solutions",
         year: "February 2026 - Present",
+        location: "Ottawa, Canada",
+        workMode: "Remote",
         description: "Working with NorthStar Utilities Solutions on enterprise utility software in a collaborative engineering environment.",
+      },
+      {
+        title: "Junior Software Developer",
+        university: "Contour Software",
+        year: "May 2026 - Present",
+        location: "Lahore, Pakistan",
+        workMode: "Hybrid",
+        description: "Contributing to the development, enhancement, and maintenance of large-scale enterprise software applications. Working across frontend, backend, database, and testing activities using Java, Angular, JavaScript, 4GL, SQL Server, Karate, Cypress, Git, and REST APIs. Developed features for Classic CIS and CIS7 and performed debugging, API/UI testing, regression testing, integration testing, and defect resolution.",
+      },
+      {
+        title: "Software Engineering Trainee",
+        university: "Contour Software",
+        year: "September 2025 - April 2026",
+        location: "Lahore, Pakistan",
+        workMode: "Hybrid",
+        description: "Strengthened skills in .NET, Java, and Angular development. Contributed to Angular frontend development, unit testing, migration from Angular 17 to 19, .NET and Java backend APIs, and Java workflow testing.",
       },
       {
         title: "Software Engineer Intern",
         university: "Optima Geeks",
         year: "July 2025 - August 2025",
+        location: "Lahore, Pakistan",
+        workMode: "Onsite",
         description:
                   "During my internship at OG, I contributed to their chrome extension for website tracking. I worked on APIs and corrected them. Also, I became familiar with Next.js and Nest.js.",
       },
@@ -73,14 +87,9 @@ const Resume = () => {
         title: "Internship in Web Development",
         university: "Punjab Workers Welfare Fund",
         year: "2024 - 2025",
+        location: "Lahore, Pakistan",
         description:
           "During my internship at PWWF, I contributed to digitalizing their systems by developing and managing the E-Letters and Academia Connect modules. I worked on streamlining the flow of letters across various departments, tracking their statuses, and managing organizational expenses. Additionally, I helped design web portals for admin, schools, and teachers while integrating a mobile application for students, enabling efficient management of courses, student progress, and resources.",
-      },
-      {
-        title: "Software Engineering Trainee",
-        university: "Contour Software",
-        year: "September 2025 - April 2026",
-        description: "Strengthened skills in .NET, Java, and Angular development. Contributed to Angular frontend development, unit testing, migration from Angular 17 to 19, .NET and Java backend APIs, and Java workflow testing.",
       },
     ],
     achievements: [
@@ -157,123 +166,137 @@ const Resume = () => {
   return (
     <Box
       sx={{
-        backgroundColor: colors.background,
+        background:
+          `radial-gradient(circle at 50% 0%, rgba(56, 189, 248, 0.08), transparent 25%), ${colors.background}`,
         color: colors.white,
         minHeight: "100vh",
-        padding: { xs: "1rem", md: "2rem" },
+        px: { xs: 2, sm: 3, md: 4 },
+        py: { xs: 6, md: 8 },
         textAlign: "center",
       }}
     >
-      <Typography variant="h4" sx={{ fontWeight: "bold", mb: 2 }}>
-        Information About Me
-      </Typography>
+      <Box sx={{ maxWidth: "1180px", mx: "auto" }}>
+        <Typography
+          sx={{ color: colors.accent, fontSize: "12px", fontWeight: 800, letterSpacing: "0.16em", mb: 1.5 }}
+        >
+          ABOUT MY JOURNEY
+        </Typography>
+        <Typography variant="h4" sx={{ fontWeight: 800, mb: 1.5, fontSize: { xs: "32px", md: "42px" } }}>
+          Information About Me
+        </Typography>
+        <Box sx={{ width: 54, height: 3, borderRadius: 99, background: colors.accent, mx: "auto", mb: 4 }} />
 
-      {/* Tabs */}
-      <Box
-        sx={{
-          display: "flex",
-          flexWrap: "wrap",
-          justifyContent: "center",
-          gap: "1rem",
-          mb: 4,
-        }}
-      >
-        {tabs.map((tab) => (
-          <Button
-            key={tab.id}
-            onClick={() => setActiveTab(tab.id)}
-            sx={{
-              backgroundColor: activeTab === tab.id ? colors.accent : colors.surface,
-              color: "white",
-              px: { xs: 2, sm: 4 },
-              py: 1,
-              borderRadius: "20px",
-              fontSize: { xs: "0.8rem", sm: "1rem" },
-            }}
-          >
-            {tab.label}
-          </Button>
-        ))}
-      </Box>
+        {/* Tabs */}
+        <Box
+          sx={{
+            display: "flex",
+            flexWrap: "wrap",
+            justifyContent: "center",
+            gap: "0.75rem",
+            mb: 5,
+          }}
+        >
+          {tabs.map((tab) => (
+            <Button
+              key={tab.id}
+              onClick={() => setActiveTab(tab.id)}
+              sx={{
+                backgroundColor: activeTab === tab.id ? colors.accent : colors.surface,
+                color: activeTab === tab.id ? colors.accentDarkText : colors.mutedText,
+                border: `1px solid ${activeTab === tab.id ? colors.accent : colors.border}`,
+                borderRadius: "12px",
+                px: { xs: 2, sm: 3 },
+                py: 1.1,
+                fontSize: { xs: "0.78rem", sm: "0.9rem" },
+                boxShadow: activeTab === tab.id ? "0 8px 24px rgba(56, 189, 248, 0.18)" : "none",
+                transition: "background-color 0.3s, color 0.3s",
+              }}
+            >
+              {tab.label}
+            </Button>
+          ))}
+        </Box>
 
-      {/* Content */}
-      {activeTab === "experience" ? (
-        <Timeline data={resumeData[activeTab]} />
-      ) : (
-        <Grid container spacing={3} justifyContent="center">
-          {resumeData[activeTab]?.map((item, index) => (
-            <Grid item xs={12} sm={8} md={6} key={index}>
-              <Card
-                sx={{
-                  backgroundColor: colors.surface,
-                  color: "white",
-                  p: { xs: 2, md: 3 },
-                  textAlign: "center",
-                  borderRadius: "12px",
-                }}
-              >
-                <CardContent>
-                  <Typography variant="h6" sx={{ fontWeight: "bold" }}>
-                    {item.title}
-                  </Typography>
-                  {item.university && (
-                    <Typography variant="body2" sx={{ color: colors.accent }}>
-                      {item.university}
+        {/* Content */}
+        {activeTab === "experience" ? (
+          <Timeline data={resumeData[activeTab]} />
+        ) : (
+          <Grid container spacing={3} justifyContent="center">
+            {resumeData[activeTab]?.map((item, index) => (
+              <Grid item xs={12} sm={8} md={6} key={index}>
+                <Card
+                  sx={{
+                    backgroundColor: colors.surface,
+                    color: colors.white,
+                    p: { xs: 2.5, md: 3.5 },
+                    textAlign: "left",
+                    borderRadius: "18px",
+                    border: `1px solid ${colors.border}`,
+                    boxShadow: "0 14px 36px rgba(2, 8, 23, 0.22)",
+                    height: "100%",
+                  }}
+                >
+                  <CardContent>
+                    <Typography variant="h6" sx={{ fontWeight: "bold" }}>
+                      {item.title}
                     </Typography>
-                  )}
-                  {item.year && (
+                    {item.university && (
+                      <Typography variant="body2" sx={{ color: colors.accent }}>
+                        {item.university}
+                      </Typography>
+                    )}
+                    {item.year && (
+                      <Typography
+                        variant="body2"
+                        sx={{
+                          backgroundColor: colors.accent,
+                          color: "black",
+                          px: 2,
+                          py: 0.5,
+                          borderRadius: "10px",
+                          display: "inline-block",
+                          mt: 1,
+                        }}
+                      >
+                        {item.year}
+                      </Typography>
+                    )}
                     <Typography
                       variant="body2"
-                      sx={{
-                        backgroundColor: colors.accent,
-                        color: "black",
-                        px: 2,
-                        py: 0.5,
-                        borderRadius: "10px",
-                        display: "inline-block",
-                        mt: 1,
-                      }}
+                      sx={{ mt: 2, fontSize: { xs: "0.9rem", md: "1rem" } }}
                     >
-                      {item.year}
+                      {item.description}
                     </Typography>
 
-
-                  )}
-                  <Typography
-                    variant="body2"
-                    sx={{ mt: 2, fontSize: { xs: "0.9rem", md: "1rem" } }}
-                  >
-                    {item.description}
-                  </Typography>
-
-                  {/* Download button ONLY for certificates */}
-                  {activeTab === "certificates" && item.link && (
-                    <Button
-                      variant="contained"
-                      sx={{
-                        mt: 2,
-                        backgroundColor: colors.accent,
-                        color: "black",
-                        borderRadius: "20px",
-                        fontWeight: "bold",
-                        textTransform: "none",
-                        "&:hover": {
-                          backgroundColor: colors.accentHover,
-                        },
-                      }}
-                      href={item.link}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      View Certificate 
-                    </Button>
-                  )}
-                </CardContent>
-              </Card>
-            </Grid>
-          ))}
-        </Grid>
-      )}
+                    {/* Download button ONLY for certificates */}
+                    {activeTab === "certificates" && item.link && (
+                      <Button
+                        variant="contained"
+                        sx={{
+                          mt: 2,
+                          backgroundColor: colors.accent,
+                          color: "black",
+                          borderRadius: "20px",
+                          fontWeight: "bold",
+                          textTransform: "none",
+                          "&:hover": {
+                            backgroundColor: colors.accentHover,
+                          },
+                        }}
+                        href={item.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        View Certificate 
+                      </Button>
+                    )}
+                  </CardContent>
+                </Card>
+              </Grid>
+            ))}
+          </Grid>
+        )}
+      </Box>
     </Box>
   );
 };

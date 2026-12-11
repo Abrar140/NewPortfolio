@@ -89,31 +89,35 @@ const MyProjects = () => {
   return (
     <Box
       sx={{
-        backgroundColor: colors.background,
+        background:
+          `radial-gradient(circle at 50% 0%, rgba(56, 189, 248, 0.07), transparent 24%), ${colors.background}`,
         color: colors.white,
         minHeight: "100vh",
-        padding: "2rem",
+        px: { xs: 2, sm: 3, md: 4 },
+        py: { xs: 6, md: 8 },
         textAlign: "center",
       }}
     >
-      <Typography variant="h6" sx={{ color: colors.accent, mb: 1 }}>
+      <Box sx={{ maxWidth: "1180px", mx: "auto" }}>
+      <Typography variant="h6" sx={{ color: colors.accent, mb: 1.5, fontSize: "12px", letterSpacing: "0.16em" }}>
         MY PROJECTS
       </Typography>
-      <Typography variant="h4" sx={{ fontWeight: "bold", mb: 2 }}>
+      <Typography variant="h4" sx={{ fontWeight: 800, mb: 1.5, fontSize: { xs: "32px", md: "42px" } }}>
         Some of My Projects
       </Typography>
-      <Typography variant="body1" sx={{ maxWidth: "600px", mx: "auto", mb: 4 }}>
+      <Typography variant="body1" sx={{ maxWidth: "620px", mx: "auto", mb: 5, color: colors.mutedText, lineHeight: 1.8 }}>
         Here are some of the projects I’ve worked on. Click below to learn more
         about them to view the code and video.
       </Typography>
 
-      <Grid container spacing={3} justifyContent="center">
+      <Grid container spacing={{ xs: 3, md: 3.5 }} justifyContent="center">
         {projects.map((project, index) => (
           <Grid item key={index} xs={12} sm={6} md={4}>
             <Project project={project} />
           </Grid>
         ))}
       </Grid>
+      </Box>
     </Box>
   );
 };

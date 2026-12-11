@@ -75,32 +75,36 @@ const Homepage = () => {
 
       <Box
         sx={{
-          minHeight: "100vh",
-          backgroundColor: colors.background,
+          minHeight: "calc(100vh - 76px)",
+          background:
+            `radial-gradient(circle at 78% 18%, rgba(56, 189, 248, 0.12), transparent 28%), linear-gradient(135deg, ${colors.background} 0%, ${colors.surfaceSoft || colors.surface} 100%)`,
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          px: 2,
+          px: { xs: 2, sm: 3 },
+          py: { xs: 6, md: 8 },
+          overflow: "hidden",
         }}
       >
         <Box
           sx={{
-            maxWidth: "1200px",
+            maxWidth: "1180px",
             width: "100%",
             display: "grid",
-            gridTemplateColumns: { xs: "1fr", md: "1fr 1fr" },
-            gap: 6,
+            gridTemplateColumns: { xs: "1fr", md: "minmax(0, 1.12fr) minmax(320px, 0.88fr)" },
+            gap: { xs: 5, md: 8 },
             alignItems: "center",
           }}
         >
           {/* LEFT CONTENT */}
-          <Box>
+          <Box sx={{ position: "relative", zIndex: 1 }}>
             <Typography
               sx={{
                 color: colors.accent,
                 fontWeight: 600,
-                letterSpacing: 1.5,
-                mb: 1,
+                letterSpacing: "0.18em",
+                mb: 2,
+                fontSize: { xs: "12px", sm: "13px" },
               }}
             >
               WELCOME TO MY PORTFOLIO
@@ -111,7 +115,8 @@ const Homepage = () => {
               sx={{
                 color: colors.white,
                 fontWeight: 800,
-                lineHeight: 1.2,
+                lineHeight: 1.08,
+                fontSize: { xs: "42px", sm: "56px", md: "64px" },
               }}
             >
               Hi, I am{" "}
@@ -125,8 +130,9 @@ const Homepage = () => {
               sx={{
                 mt: 2,
                 color: colors.accent,
-                minHeight: "32px",
-                fontWeight: 600,
+                minHeight: "38px",
+                fontWeight: 700,
+                fontSize: { xs: "20px", sm: "24px" },
               }}
             >
               {text}
@@ -136,9 +142,10 @@ const Homepage = () => {
             <Typography
               sx={{
                 mt: 3,
-                color: colors.white,
-                maxWidth: "520px",
-                lineHeight: 1.7,
+                color: colors.mutedText,
+                maxWidth: "560px",
+                lineHeight: 1.85,
+                fontSize: { xs: "15px", md: "16px" },
               }}
             >
               Passionate Software Engineer with experience building and enhancing
@@ -148,7 +155,7 @@ const Homepage = () => {
             </Typography>
 
             {/* SOCIAL ICONS */}
-            <Stack direction="row" spacing={2} sx={{ mt: 4 }}>
+            <Stack direction="row" spacing={1.5} sx={{ mt: 4 }}>
               {[
                 {
                   icon: <LinkedIn />,
@@ -172,11 +179,15 @@ const Homepage = () => {
                   href={item.link}
                   target="_blank"
                   sx={{
-                    backgroundColor: colors.accent,
-                    color: colors.background,
+                    backgroundColor: "rgba(148, 163, 184, 0.08)",
+                    color: colors.accent,
+                    border: `1px solid ${colors.border}`,
+                    width: 46,
+                    height: 46,
                     transition: "0.3s",
                     "&:hover": {
-                      backgroundColor: colors.accent,
+                      backgroundColor: "rgba(56, 189, 248, 0.14)",
+                      borderColor: "rgba(56, 189, 248, 0.38)",
                       transform: "translateY(-3px)",
                     },
                   }}
@@ -198,9 +209,11 @@ const Homepage = () => {
                 sx={{
                   backgroundColor: colors.accent,
                   color: colors.background,
-                  px: 4,
-                  py: 1.3,
-                  fontWeight: 600,
+                  px: { xs: 3, sm: 4 },
+                  py: 1.4,
+                  borderRadius: "12px",
+                  fontWeight: 700,
+                  boxShadow: "0 10px 30px rgba(56, 189, 248, 0.16)",
                   "&:hover": {
                     backgroundColor: colors.accent,
                   },
@@ -213,11 +226,12 @@ const Homepage = () => {
                 onClick={copyEmail}
                 startIcon={<ContentCopy />}
                 sx={{
-                  border: `2px solid ${colors.accent}`,
+                  border: `1px solid ${colors.accent}`,
+                  borderRadius: "12px",
                   color: colors.accent,
-                  px: 4,
-                  py: 1.3,
-                  fontWeight: 600,
+                  px: { xs: 3, sm: 4 },
+                  py: 1.4,
+                  fontWeight: 700,
                   "&:hover": {
                     backgroundColor: colors.accent,
                     color: colors.background,
@@ -234,21 +248,37 @@ const Homepage = () => {
             sx={{
               display: "flex",
               justifyContent: "center",
+              position: "relative",
             }}
           >
             <Box
               sx={{
-                borderRadius: "16px",
+                position: "absolute",
+                width: { xs: "290px", sm: "360px", md: "420px" },
+                height: { xs: "290px", sm: "360px", md: "420px" },
+                borderRadius: "50%",
+                background: "radial-gradient(circle, rgba(56,189,248,0.16), transparent 68%)",
+                filter: "blur(2px)",
+              }}
+            />
+            <Box
+              sx={{
+                position: "relative",
+                borderRadius: { xs: "28px", md: "36px" },
                 overflow: "hidden",
                 boxShadow: shadows.image,
-                maxWidth: "380px",
-                border: `2px solid ${colors.accent}`,
+                width: "100%",
+                maxWidth: { xs: "300px", sm: "360px", md: "390px" },
+                border: `1px solid ${colors.border}`,
+                transform: { md: "rotate(1deg)" },
+                "&:hover": { transform: { md: "rotate(0deg) translateY(-4px)" } },
+                transition: "transform 0.35s ease",
               }}
             >
               <img
                 src={AbrarImage}
                 alt="Muhammad Abrar"
-                style={{ width: "100%", display: "block" }}
+                style={{ width: "100%", display: "block", aspectRatio: "4 / 5", objectFit: "cover" }}
               />
             </Box>
           </Box>
